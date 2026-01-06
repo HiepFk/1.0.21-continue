@@ -20,7 +20,7 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: root-cache
         with:
           path: node_modules
@@ -40,7 +40,7 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
@@ -61,12 +61,12 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
@@ -91,12 +91,12 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -118,12 +118,12 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
@@ -150,13 +150,13 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: root-cache
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: core-cache
         with:
           path: core/node_modules
@@ -178,25 +178,25 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: root-cache
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: core-cache
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -230,29 +230,29 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: gui-cache
         with:
           path: gui/node_modules
           key: ${{ runner.os }}-gui-node-modules-${{ hashFiles('gui/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -283,29 +283,29 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: gui-cache
         with:
           path: gui/node_modules
           key: ${{ runner.os }}-gui-node-modules-${{ hashFiles('gui/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
           key: ${{ runner.os }}-openai-adapters-node-modules-${{ hashFiles('packages/openai-adapters/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
@@ -338,29 +338,29 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: binary-cache
         with:
           path: binary/node_modules
           key: ${{ runner.os }}-binary-node-modules-${{ hashFiles('binary/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -401,29 +401,29 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: vscode-cache
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -457,29 +457,29 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: vscode-cache
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -517,18 +517,18 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -569,7 +569,7 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
@@ -594,12 +594,12 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: node_modules
           key: ${{ runner.os }}-root-node-modules-${{ hashFiles('package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -630,12 +630,12 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Cache node modules
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
@@ -689,25 +689,25 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: vscode-node-modules-cache
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: core-node-modules-cache
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -750,19 +750,19 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: vscode-node-modules-cache
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: storage-cache
         with:
           path: extensions/vscode/e2e/storage
           key: ${{ runner.os }}-vscode-storage-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
@@ -811,14 +811,14 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: vscode-node-modules-cache
         with:
           path: extensions/vscode/node_modules
           key: ${{ runner.os }}-vscode-node-modules-${{ hashFiles('extensions/vscode/package-lock.json') }}
 
       # We don't want to cache the Continue extension, so it is deleted at the end of the job
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: test-extensions-cache
         with:
           path: extensions/vscode/e2e/.test-extensions
@@ -836,13 +836,13 @@ jobs:
           name: vscode-e2e-dependencies
           path: extensions/vscode/e2e/storage
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -931,24 +931,24 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: gui-cache
         with:
           path: gui/node_modules
           key: ${{ runner.os }}-gui-node-modules-${{ hashFiles('gui/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -981,18 +981,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: core/node_modules
           key: ${{ runner.os }}-core-node-modules-${{ hashFiles('core/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: config-yaml-cache
         with:
           path: packages/config-yaml/node_modules
           key: ${{ runner.os }}-config-yaml-node-modules-${{ hashFiles('packages/config-yaml/package-lock.json') }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: openai-adapters-cache
         with:
           path: packages/openai-adapters/node_modules
@@ -1027,7 +1027,7 @@ jobs:
         with:
           node-version-file: ".nvmrc"
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: gui-cache
         with:
           path: gui/node_modules
@@ -1043,7 +1043,7 @@ jobs:
           # https://github.com/microsoft/vscode-ripgrep/issues/9#issuecomment-643965333
           GITHUB_TOKEN: ${{ secrets.CI_GITHUB_TOKEN }}
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         id: binary-cache
         with:
           path: binary/node_modules
